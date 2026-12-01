@@ -1,0 +1,93 @@
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap");
+
+/* Personalização do Spectral. Mantenha os créditos e estilos originais em main.css. */
+:root { --accent: #56e0c1; --accent-blue: #54a9eb; }
+html { scroll-behavior: auto; scroll-padding-top: 3.5rem; }
+body { background: #142238; }
+#header { display: flex; align-items: center; justify-content: space-between; padding: 0 2.5em; }
+#header h1 { position: static; margin: 0; font-size: .88em; letter-spacing: .08em; }
+#header .site-nav { display: flex; gap: 1.35rem; align-items: center; }
+#header .site-nav a { border: 0; font-size: .78em; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; }
+#header .site-nav a:hover, a:hover { color: var(--accent); }
+#banner { background: linear-gradient(135deg, #0d263c 0%, #123b54 45%, #14625c 100%); }
+#banner .inner { position: relative; z-index: 1; }
+#banner h2 { font-size: clamp(1.8rem, 4vw, 3.4rem); }
+#banner .subtitle { font-size: 1.1rem; letter-spacing: .09em; }
+#banner .intro { max-width: 48rem; margin: 1.5rem auto; line-height: 1.9; letter-spacing: normal; text-transform: none; }
+#banner .actions { justify-content: center; }
+#banner .button.primary { background: var(--accent); color: #103046 !important; }
+.section-heading { text-align: center; margin-bottom: 2.6rem; }
+.section-heading p { max-width: 47rem; margin: 0 auto; opacity: .86; }
+.tech-grid { display: flex; flex-wrap: wrap; justify-content: center; gap: .75rem; max-width: 60rem; margin: 0 auto; padding: 0; list-style: none; }
+.tech-grid li { border: 1px solid rgba(255,255,255,.25); border-radius: 2rem; padding: .55rem 1.1rem; background: rgba(255,255,255,.07); font-size: .88rem; font-weight: 600; }
+.skill-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1.4rem; max-width: 66rem; margin: 0 auto; }
+.skill-card { background: rgba(255,255,255,.055); border: 1px solid rgba(255,255,255,.14); border-radius: .7rem; padding: 1.8rem; }
+.skill-card h3 { color: #fff; margin-bottom: .65rem; }
+.skill-card p { margin: 0; opacity: .85; }
+.project-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 1.4rem; max-width: 72rem; margin: 0 auto; }
+.project-card { display: flex; flex-direction: column; background: #1d3349; border: 1px solid rgba(255,255,255,.14); border-radius: .85rem; overflow: hidden; }
+.project-art { display: grid; place-items: center; min-height: 12rem; font-size: 3.5rem; font-weight: 800; background: linear-gradient(135deg, #18435b, #167267); color: #e6fff9; letter-spacing: .04em; }
+.project-card:nth-child(2) .project-art { background: linear-gradient(135deg, #254568, #2a777b); }
+.project-card:nth-child(3) .project-art { background: linear-gradient(135deg, #243c65, #275b80); }
+.project-card .content { padding: 1.6rem; flex: 1; display: flex; flex-direction: column; }
+.project-card h3 { margin-bottom: .7rem; }
+.project-card p { flex: 1; opacity: .85; font-size: .93rem; }
+.project-card .tags { margin-bottom: 1.1rem; color: #a7e7df; font-size: .78rem; }
+.project-card .actions { margin: 0; }
+.project-card .button { width: 100%; text-align: center; }
+#contact { text-align: center; background: linear-gradient(135deg,#173e57,#17635c); }
+#contact .contact-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem; }
+#contact .contact-links a { border: 1px solid rgba(255,255,255,.35); border-radius: 3rem; padding: .65rem 1.4rem; }
+#footer { background: #0f2031; padding: 2.5rem 1rem; text-align: center; }
+#footer p { margin: 0; font-size: .75rem; opacity: .7; }
+.detail-hero { padding: 8rem 2rem 3rem; text-align: center; background: linear-gradient(135deg,#183c56,#16645c); }
+.detail-hero p { max-width: 48rem; margin: auto; }
+.detail-body { max-width: 55rem; margin: 0 auto; padding: 4rem 1.5rem; }
+.detail-body h2 { margin-top: 2rem; }
+.detail-body .actions { margin-top: 2rem; }
+a:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
+@media (max-width: 980px) { .project-grid { grid-template-columns: 1fr; max-width: 37rem; } }
+@media (max-width: 736px) {
+ #header { padding: 0 1rem; }
+ #header h1 { font-size: .65rem; }
+ #header .site-nav { gap: .55rem; }
+ #header .site-nav a { font-size: .58rem; letter-spacing: 0; }
+ .skill-grid { grid-template-columns: 1fr; }
+ .tech-grid { gap: .5rem; }
+ .tech-grid li { font-size: .75rem; }
+ .wrapper { padding-left: 1rem; padding-right: 1rem; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+/* Paleta da página inicial: contraste e continuidade entre as seções. */
+#about { background: #14534f; color: #f0faf8; }
+#skills { background: #6264a4; color: #edf7f8; }
+#projects { background: linear-gradient(135deg, #164b4e, #23485c); color: #f0faf8; }
+#contact { color: #edf7f8; }
+#about header.major p, #skills header.major p, #projects header.major p, #contact header.major p {
+ color: #e4f1f2; opacity: 1; letter-spacing: .035em;
+}
+#about header.major h2, #skills header.major h2, #projects header.major h2, #contact header.major h2 { border-color: rgba(86,224,193,.45); }
+#about .tech-grid li { background: #103c3e; color: #cafff2; border-color: #559a91; }
+#skills .skill-card { background: rgba(255,255,255,.065); border-color: rgba(255,255,255,.22); }
+#skills .skill-card p, #projects .project-card p { color: #e4edf2; opacity: 1; letter-spacing: .035em; }
+#projects .project-card { border-color: #426875; }
+#banner .inner { padding-inline: 1.25rem; }
+#banner .button.primary:hover { background-color: #80edda !important; }
+
+/* Tipografia Manrope em todo o portfólio. */
+body, input, select, textarea, button { font-family: "Manrope", "Open Sans", sans-serif; letter-spacing: .015em; }
+h1, h2, h3, h4, h5, h6 { font-family: "Manrope", "Open Sans", sans-serif; letter-spacing: .06em; font-weight: 800; }
+#banner .subtitle { letter-spacing: .045em; }
+.button, #header .site-nav a { letter-spacing: .055em; font-weight: 700; }
+#about header.major p, #skills header.major p, #projects header.major p, #contact header.major p, #skills .skill-card p, #projects .project-card p { letter-spacing: .015em; }
+
+/* Manrope: composição tipográfica da opção 3. */
+body, input, select, textarea, button, .button { font-family: "Manrope", "Open Sans", sans-serif; }
+h1, h2, h3, h4, h5, h6 { text-transform: none; letter-spacing: -.025em; font-weight: 700; }
+#banner h2 { font-weight: 700; letter-spacing: -.035em; text-transform: none; }
+#banner .subtitle { font-weight: 600; letter-spacing: .055em; color: #8ce8d5; }
+#banner .intro { font-weight: 400; letter-spacing: 0; color: #d7e8ed; }
+.button, #header .site-nav a { text-transform: none; letter-spacing: 0; font-weight: 600; }
+.tech-grid li { letter-spacing: 0; font-weight: 600; }
+#skills .skill-card { background: rgba(255,255,255,.075); border-color: rgba(255,255,255,.26); }
