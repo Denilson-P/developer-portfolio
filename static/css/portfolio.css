@@ -9,7 +9,7 @@ body { background: #142238; }
 #header .site-nav { display: flex; gap: 1.35rem; align-items: center; }
 #header .site-nav a { border: 0; font-size: .78em; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; }
 #header .site-nav a:hover, a:hover { color: var(--accent); }
-#banner { background: linear-gradient(135deg, #0d263c 0%, #123b54 45%, #14625c 100%); }
+#banner { background: #f2edda; }
 #banner .inner { position: relative; z-index: 1; }
 #banner h2 { font-size: clamp(1.8rem, 4vw, 3.4rem); }
 #banner .subtitle { font-size: 1.1rem; letter-spacing: .09em; }
@@ -61,7 +61,7 @@ a:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
 
 /* Paleta da página inicial: contraste e continuidade entre as seções. */
 #about { background: #14534f; color: #f0faf8; }
-#skills { background: #6264a4; color: #edf7f8; }
+#skills { background: #f0ebd5; color: #253c43; }
 #projects { background: linear-gradient(135deg, #164b4e, #23485c); color: #f0faf8; }
 #contact { color: #edf7f8; }
 #about header.major p, #skills header.major p, #projects header.major p, #contact header.major p {
@@ -91,3 +91,114 @@ h1, h2, h3, h4, h5, h6 { text-transform: none; letter-spacing: -.025em; font-wei
 .button, #header .site-nav a { text-transform: none; letter-spacing: 0; font-weight: 600; }
 .tech-grid li { letter-spacing: 0; font-weight: 600; }
 #skills .skill-card { background: rgba(255,255,255,.075); border-color: rgba(255,255,255,.26); }
+
+/* Banner claro e dimensões responsivas. */
+body.landing #banner, body.is-mobile.landing #banner {
+ background: #f2edda;
+ height: auto;
+ min-height: clamp(26rem, 75vh, 43rem);
+ padding: clamp(5rem, 9vw, 8rem) 1.25rem clamp(4rem, 7vw, 6rem);
+ color: #142e3b;
+}
+#banner .inner { width: 100%; max-width: 64rem; margin: 0 auto; padding-inline: 0; }
+#banner h2 { color: #142e3b; font-size: clamp(2rem, 4vw, 3.4rem); max-width: 100%; overflow-wrap: anywhere; }
+#banner h2::before, #banner h2::after { background: #17635c; }
+#banner .subtitle { color: #14534f; }
+#banner .intro { color: #253c43; max-width: 48rem; }
+#banner .button.primary { background: #14534f; color: #fff !important; }
+#banner .button.primary:hover { background-color: #17635c !important; }
+#banner::after { background: #f2edda; }
+body.landing #header.alt { background: #f2edda; }
+#header.alt .site-nav a { color: #142e3b; }
+#header.alt .site-nav a:hover { color: #17635c; }
+.wrapper > .inner { width: min(100%, 72rem); margin-inline: auto; }
+.wrapper { padding-inline: clamp(1rem, 4vw, 3rem); }
+#banner .actions, .detail-body .actions { flex-wrap: wrap; }
+.project-card .content { min-width: 0; }
+.project-card .button { padding-inline: .75em; }
+@media (max-width: 736px) {
+ body.landing #banner, body.is-mobile.landing #banner { min-height: 0; padding: 6rem 1.25rem 4rem; }
+ #banner .subtitle { font-size: 1rem; }
+ #banner .intro { line-height: 1.7; }
+}
+@media (prefers-reduced-motion: reduce) {
+ #banner h2, #banner h2::before, #banner h2::after, #banner::after { transition: none !important; }
+}
+
+/* Áreas de atuação: fundo bege e contraste adequado. */
+#skills h2, #skills .skill-card h3 { color: #142e3b; }
+#skills header.major p, #skills .skill-card p { color: #253c43; opacity: 1; }
+#skills header.major h2 { border-color: #17635c; }
+#skills .skill-card { background: #e5dfc8; border-color: #bdb69d; }
+
+/* Contatos: fundo bege e contraste adequado. */
+#contact { background: #f0ebd5; color: #253c43; }
+#contact header.major h2 { color: #142e3b; border-color: #17635c; }
+#contact header.major p { color: #253c43; opacity: 1; }
+#contact .contact-links a { color: #14534f; background: #e5dfc8; border-color: #bdb69d; }
+#contact .contact-links a:hover { color: #fff; background: #14534f; border-color: #14534f; }
+#contact .contact-links a:focus-visible { outline-color: #14534f; }
+
+
+/* Páginas de projetos: demonstrações e conteúdo técnico. */
+.detail-body .detail-steps { padding-left: 1.25em; margin-bottom: 2em; }
+.detail-body .detail-steps li { padding-left: .25em; margin-bottom: .65em; }
+.project-video { position: relative; width: 100%; aspect-ratio: 16 / 9; background: #0f2031; border: 1px solid #426875; border-radius: .75rem; overflow: hidden; }
+.project-video iframe { display: block; width: 100%; height: 100%; border: 0; }
+.video-external { margin: .8rem 0 2rem; font-size: .9em; }
+.video-external a { color: #a7e7df; }
+.project-coming-soon { text-align: center; background: #1d3349; border: 1px solid #426875; border-radius: .75rem; padding: clamp(1.5rem, 5vw, 3rem); margin-bottom: 2rem; }
+.project-coming-soon > .icon { color: #56e0c1; font-size: 1.6rem; }
+.project-coming-soon h3 { margin: .75rem 0; color: #e6fff9; }
+.project-coming-soon p { margin: 0; color: #dbe9ed; }
+.detail-body .actions { gap: .75rem; margin-left: 0; }
+.detail-body .actions li { padding: 0; max-width: 100%; }
+.detail-body .actions .button { height: auto; min-height: 3.125em; line-height: 1.4; padding: .85em 1.5em; white-space: normal; }
+@media (max-width: 480px) { .detail-body .actions li { padding: 0; } }
+
+/* Escala visual compacta: sem zoom artificial e sem alterar a paleta. */
+html { font-size: 14px; }
+body, input, select, textarea { font-size: 15px; }
+#header { padding-inline: clamp(1rem, 3vw, 2rem); }
+#header h1 { font-size: .85em; }
+body.landing #banner, body.is-mobile.landing #banner {
+ min-height: clamp(23rem, 65vh, 38rem);
+ padding: clamp(4rem, 7vw, 6rem) 1.25rem clamp(3rem, 5vw, 4.5rem);
+}
+#banner h2 { font-size: clamp(2rem, 3.4vw, 3.2rem); }
+#banner .intro { margin-block: 1.2rem; line-height: 1.75; }
+.wrapper { padding-block: clamp(2.5rem, 5vw, 4.5rem); }
+.wrapper > .inner { width: min(100%, 72rem); }
+header.major, .section-heading { margin-bottom: 2rem; }
+header.major h2 { padding-bottom: .75em; }
+.tech-grid { gap: .65rem; }
+.skill-card { padding: 1.5rem; }
+.project-art { min-height: 11rem; }
+.project-card .content { padding: 1.4rem; }
+.project-card p { line-height: 1.75; }
+#contact .contact-links { gap: .8rem; }
+#footer { padding: 2rem 1rem; }
+.detail-hero { padding: 5.5rem 1.5rem 2.5rem; }
+.detail-body { max-width: 63rem; padding: 2.5rem 1.5rem; }
+.detail-body h2 { margin-top: 1.6rem; margin-bottom: .8rem; }
+.detail-body p { margin-bottom: 1.4em; line-height: 1.75; }
+.detail-body .detail-steps { margin-bottom: 1.5em; }
+.project-video { max-width: 880px; margin-inline: auto; }
+.video-external { margin-block: .8rem 1.5rem; }
+.detail-body .actions { margin-top: 1.5rem; }
+.detail-body .actions .button { padding: .7em 1.25em; min-height: 2.9em; }
+@media (min-width: 981px) { .project-grid { grid-template-columns: repeat(3,minmax(0,1fr)); } }
+@media (max-width: 736px) {
+ html { font-size: 14px; }
+ body, input, select, textarea { font-size: 15px; }
+ body.landing #banner, body.is-mobile.landing #banner { min-height: 0; padding: 5rem 1.25rem 3rem; }
+ #header { padding-inline: .75rem; }
+ #header h1 { font-size: .72em; }
+ #header .site-nav { gap: .5rem; }
+ #header .site-nav a { font-size: .72em; }
+ .wrapper { padding-block: 2.5rem; }
+ .detail-hero { padding: 4rem 1rem 2rem; }
+ .detail-body { padding: 1.75rem 1rem; }
+ .project-card p { font-size: 1rem; }
+ .tech-grid li { font-size: .85rem; }
+}
