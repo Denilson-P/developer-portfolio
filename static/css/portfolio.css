@@ -1,0 +1,204 @@
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap");
+
+/* Personalização do Spectral. Mantenha os créditos e estilos originais em main.css. */
+:root { --accent: #56e0c1; --accent-blue: #54a9eb; }
+html { scroll-behavior: auto; scroll-padding-top: 3.5rem; }
+body { background: #142238; }
+#header { display: flex; align-items: center; justify-content: space-between; padding: 0 2.5em; }
+#header h1 { position: static; margin: 0; font-size: .88em; letter-spacing: .08em; }
+#header .site-nav { display: flex; gap: 1.35rem; align-items: center; }
+#header .site-nav a { border: 0; font-size: .78em; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; }
+#header .site-nav a:hover, a:hover { color: var(--accent); }
+#banner { background: #f2edda; }
+#banner .inner { position: relative; z-index: 1; }
+#banner h2 { font-size: clamp(1.8rem, 4vw, 3.4rem); }
+#banner .subtitle { font-size: 1.1rem; letter-spacing: .09em; }
+#banner .intro { max-width: 48rem; margin: 1.5rem auto; line-height: 1.9; letter-spacing: normal; text-transform: none; }
+#banner .actions { justify-content: center; }
+#banner .button.primary { background: var(--accent); color: #103046 !important; }
+.section-heading { text-align: center; margin-bottom: 2.6rem; }
+.section-heading p { max-width: 47rem; margin: 0 auto; opacity: .86; }
+.tech-grid { display: flex; flex-wrap: wrap; justify-content: center; gap: .75rem; max-width: 60rem; margin: 0 auto; padding: 0; list-style: none; }
+.tech-grid li { border: 1px solid rgba(255,255,255,.25); border-radius: 2rem; padding: .55rem 1.1rem; background: rgba(255,255,255,.07); font-size: .88rem; font-weight: 600; }
+.skill-grid { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 1.4rem; max-width: 66rem; margin: 0 auto; }
+.skill-card { background: rgba(255,255,255,.055); border: 1px solid rgba(255,255,255,.14); border-radius: .7rem; padding: 1.8rem; }
+.skill-card h3 { color: #fff; margin-bottom: .65rem; }
+.skill-card p { margin: 0; opacity: .85; }
+.project-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 1.4rem; max-width: 72rem; margin: 0 auto; }
+.project-card { display: flex; flex-direction: column; background: #1d3349; border: 1px solid rgba(255,255,255,.14); border-radius: .85rem; overflow: hidden; }
+.project-art { display: grid; place-items: center; min-height: 12rem; font-size: 3.5rem; font-weight: 800; background: linear-gradient(135deg, #18435b, #167267); color: #e6fff9; letter-spacing: .04em; }
+.project-card:nth-child(2) .project-art { background: linear-gradient(135deg, #254568, #2a777b); }
+.project-card:nth-child(3) .project-art { background: linear-gradient(135deg, #243c65, #275b80); }
+.project-card .content { padding: 1.6rem; flex: 1; display: flex; flex-direction: column; }
+.project-card h3 { margin-bottom: .7rem; }
+.project-card p { flex: 1; opacity: .85; font-size: .93rem; }
+.project-card .tags { margin-bottom: 1.1rem; color: #a7e7df; font-size: .78rem; }
+.project-card .actions { margin: 0; }
+.project-card .button { width: 100%; text-align: center; }
+#contact { text-align: center; background: linear-gradient(135deg,#173e57,#17635c); }
+#contact .contact-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 1rem; }
+#contact .contact-links a { border: 1px solid rgba(255,255,255,.35); border-radius: 3rem; padding: .65rem 1.4rem; }
+#footer { background: #0f2031; padding: 2.5rem 1rem; text-align: center; }
+#footer p { margin: 0; font-size: .75rem; opacity: .7; }
+.detail-hero { padding: 8rem 2rem 3rem; text-align: center; background: linear-gradient(135deg,#183c56,#16645c); }
+.detail-hero p { max-width: 48rem; margin: auto; }
+.detail-body { max-width: 55rem; margin: 0 auto; padding: 4rem 1.5rem; }
+.detail-body h2 { margin-top: 2rem; }
+.detail-body .actions { margin-top: 2rem; }
+a:focus-visible { outline: 3px solid var(--accent); outline-offset: 4px; }
+@media (max-width: 980px) { .project-grid { grid-template-columns: 1fr; max-width: 37rem; } }
+@media (max-width: 736px) {
+ #header { padding: 0 1rem; }
+ #header h1 { font-size: .65rem; }
+ #header .site-nav { gap: .55rem; }
+ #header .site-nav a { font-size: .58rem; letter-spacing: 0; }
+ .skill-grid { grid-template-columns: 1fr; }
+ .tech-grid { gap: .5rem; }
+ .tech-grid li { font-size: .75rem; }
+ .wrapper { padding-left: 1rem; padding-right: 1rem; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+/* Paleta da página inicial: contraste e continuidade entre as seções. */
+#about { background: #14534f; color: #f0faf8; }
+#skills { background: #f0ebd5; color: #253c43; }
+#projects { background: linear-gradient(135deg, #164b4e, #23485c); color: #f0faf8; }
+#contact { color: #edf7f8; }
+#about header.major p, #skills header.major p, #projects header.major p, #contact header.major p {
+ color: #e4f1f2; opacity: 1; letter-spacing: .035em;
+}
+#about header.major h2, #skills header.major h2, #projects header.major h2, #contact header.major h2 { border-color: rgba(86,224,193,.45); }
+#about .tech-grid li { background: #103c3e; color: #cafff2; border-color: #559a91; }
+#skills .skill-card { background: rgba(255,255,255,.065); border-color: rgba(255,255,255,.22); }
+#skills .skill-card p, #projects .project-card p { color: #e4edf2; opacity: 1; letter-spacing: .035em; }
+#projects .project-card { border-color: #426875; }
+#banner .inner { padding-inline: 1.25rem; }
+#banner .button.primary:hover { background-color: #80edda !important; }
+
+/* Tipografia Manrope em todo o portfólio. */
+body, input, select, textarea, button { font-family: "Manrope", "Open Sans", sans-serif; letter-spacing: .015em; }
+h1, h2, h3, h4, h5, h6 { font-family: "Manrope", "Open Sans", sans-serif; letter-spacing: .06em; font-weight: 800; }
+#banner .subtitle { letter-spacing: .045em; }
+.button, #header .site-nav a { letter-spacing: .055em; font-weight: 700; }
+#about header.major p, #skills header.major p, #projects header.major p, #contact header.major p, #skills .skill-card p, #projects .project-card p { letter-spacing: .015em; }
+
+/* Manrope: composição tipográfica da opção 3. */
+body, input, select, textarea, button, .button { font-family: "Manrope", "Open Sans", sans-serif; }
+h1, h2, h3, h4, h5, h6 { text-transform: none; letter-spacing: -.025em; font-weight: 700; }
+#banner h2 { font-weight: 700; letter-spacing: -.035em; text-transform: none; }
+#banner .subtitle { font-weight: 600; letter-spacing: .055em; color: #8ce8d5; }
+#banner .intro { font-weight: 400; letter-spacing: 0; color: #d7e8ed; }
+.button, #header .site-nav a { text-transform: none; letter-spacing: 0; font-weight: 600; }
+.tech-grid li { letter-spacing: 0; font-weight: 600; }
+#skills .skill-card { background: rgba(255,255,255,.075); border-color: rgba(255,255,255,.26); }
+
+/* Banner claro e dimensões responsivas. */
+body.landing #banner, body.is-mobile.landing #banner {
+ background: #f2edda;
+ height: auto;
+ min-height: clamp(26rem, 75vh, 43rem);
+ padding: clamp(5rem, 9vw, 8rem) 1.25rem clamp(4rem, 7vw, 6rem);
+ color: #142e3b;
+}
+#banner .inner { width: 100%; max-width: 64rem; margin: 0 auto; padding-inline: 0; }
+#banner h2 { color: #142e3b; font-size: clamp(2rem, 4vw, 3.4rem); max-width: 100%; overflow-wrap: anywhere; }
+#banner h2::before, #banner h2::after { background: #17635c; }
+#banner .subtitle { color: #14534f; }
+#banner .intro { color: #253c43; max-width: 48rem; }
+#banner .button.primary { background: #14534f; color: #fff !important; }
+#banner .button.primary:hover { background-color: #17635c !important; }
+#banner::after { background: #f2edda; }
+body.landing #header.alt { background: #f2edda; }
+#header.alt .site-nav a { color: #142e3b; }
+#header.alt .site-nav a:hover { color: #17635c; }
+.wrapper > .inner { width: min(100%, 72rem); margin-inline: auto; }
+.wrapper { padding-inline: clamp(1rem, 4vw, 3rem); }
+#banner .actions, .detail-body .actions { flex-wrap: wrap; }
+.project-card .content { min-width: 0; }
+.project-card .button { padding-inline: .75em; }
+@media (max-width: 736px) {
+ body.landing #banner, body.is-mobile.landing #banner { min-height: 0; padding: 6rem 1.25rem 4rem; }
+ #banner .subtitle { font-size: 1rem; }
+ #banner .intro { line-height: 1.7; }
+}
+@media (prefers-reduced-motion: reduce) {
+ #banner h2, #banner h2::before, #banner h2::after, #banner::after { transition: none !important; }
+}
+
+/* Áreas de atuação: fundo bege e contraste adequado. */
+#skills h2, #skills .skill-card h3 { color: #142e3b; }
+#skills header.major p, #skills .skill-card p { color: #253c43; opacity: 1; }
+#skills header.major h2 { border-color: #17635c; }
+#skills .skill-card { background: #e5dfc8; border-color: #bdb69d; }
+
+/* Contatos: fundo bege e contraste adequado. */
+#contact { background: #f0ebd5; color: #253c43; }
+#contact header.major h2 { color: #142e3b; border-color: #17635c; }
+#contact header.major p { color: #253c43; opacity: 1; }
+#contact .contact-links a { color: #14534f; background: #e5dfc8; border-color: #bdb69d; }
+#contact .contact-links a:hover { color: #fff; background: #14534f; border-color: #14534f; }
+#contact .contact-links a:focus-visible { outline-color: #14534f; }
+
+
+/* Páginas de projetos: demonstrações e conteúdo técnico. */
+.detail-body .detail-steps { padding-left: 1.25em; margin-bottom: 2em; }
+.detail-body .detail-steps li { padding-left: .25em; margin-bottom: .65em; }
+.project-video { position: relative; width: 100%; aspect-ratio: 16 / 9; background: #0f2031; border: 1px solid #426875; border-radius: .75rem; overflow: hidden; }
+.project-video iframe { display: block; width: 100%; height: 100%; border: 0; }
+.video-external { margin: .8rem 0 2rem; font-size: .9em; }
+.video-external a { color: #a7e7df; }
+.project-coming-soon { text-align: center; background: #1d3349; border: 1px solid #426875; border-radius: .75rem; padding: clamp(1.5rem, 5vw, 3rem); margin-bottom: 2rem; }
+.project-coming-soon > .icon { color: #56e0c1; font-size: 1.6rem; }
+.project-coming-soon h3 { margin: .75rem 0; color: #e6fff9; }
+.project-coming-soon p { margin: 0; color: #dbe9ed; }
+.detail-body .actions { gap: .75rem; margin-left: 0; }
+.detail-body .actions li { padding: 0; max-width: 100%; }
+.detail-body .actions .button { height: auto; min-height: 3.125em; line-height: 1.4; padding: .85em 1.5em; white-space: normal; }
+@media (max-width: 480px) { .detail-body .actions li { padding: 0; } }
+
+/* Escala visual compacta: sem zoom artificial e sem alterar a paleta. */
+html { font-size: 14px; }
+body, input, select, textarea { font-size: 15px; }
+#header { padding-inline: clamp(1rem, 3vw, 2rem); }
+#header h1 { font-size: .85em; }
+body.landing #banner, body.is-mobile.landing #banner {
+ min-height: clamp(23rem, 65vh, 38rem);
+ padding: clamp(4rem, 7vw, 6rem) 1.25rem clamp(3rem, 5vw, 4.5rem);
+}
+#banner h2 { font-size: clamp(2rem, 3.4vw, 3.2rem); }
+#banner .intro { margin-block: 1.2rem; line-height: 1.75; }
+.wrapper { padding-block: clamp(2.5rem, 5vw, 4.5rem); }
+.wrapper > .inner { width: min(100%, 72rem); }
+header.major, .section-heading { margin-bottom: 2rem; }
+header.major h2 { padding-bottom: .75em; }
+.tech-grid { gap: .65rem; }
+.skill-card { padding: 1.5rem; }
+.project-art { min-height: 11rem; }
+.project-card .content { padding: 1.4rem; }
+.project-card p { line-height: 1.75; }
+#contact .contact-links { gap: .8rem; }
+#footer { padding: 2rem 1rem; }
+.detail-hero { padding: 5.5rem 1.5rem 2.5rem; }
+.detail-body { max-width: 63rem; padding: 2.5rem 1.5rem; }
+.detail-body h2 { margin-top: 1.6rem; margin-bottom: .8rem; }
+.detail-body p { margin-bottom: 1.4em; line-height: 1.75; }
+.detail-body .detail-steps { margin-bottom: 1.5em; }
+.project-video { max-width: 880px; margin-inline: auto; }
+.video-external { margin-block: .8rem 1.5rem; }
+.detail-body .actions { margin-top: 1.5rem; }
+.detail-body .actions .button { padding: .7em 1.25em; min-height: 2.9em; }
+@media (min-width: 981px) { .project-grid { grid-template-columns: repeat(3,minmax(0,1fr)); } }
+@media (max-width: 736px) {
+ html { font-size: 14px; }
+ body, input, select, textarea { font-size: 15px; }
+ body.landing #banner, body.is-mobile.landing #banner { min-height: 0; padding: 5rem 1.25rem 3rem; }
+ #header { padding-inline: .75rem; }
+ #header h1 { font-size: .72em; }
+ #header .site-nav { gap: .5rem; }
+ #header .site-nav a { font-size: .72em; }
+ .wrapper { padding-block: 2.5rem; }
+ .detail-hero { padding: 4rem 1rem 2rem; }
+ .detail-body { padding: 1.75rem 1rem; }
+ .project-card p { font-size: 1rem; }
+ .tech-grid li { font-size: .85rem; }
+}
